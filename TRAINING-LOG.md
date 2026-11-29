@@ -3,86 +3,50 @@
 
 ## 1. Overview
 
-This document tracks my practical training
-in IT infrastructure, networking,
-telecommunications, system administration
-and cybersecurity.
+This document tracks practical training activities,
+laboratory progress and time invested in IT infrastructure,
+networking, telecommunications and system administration.
 
-## 2. Professional Objectives
-
-- IT Support Level 1 and Level 2
-- System Administration
-- Network Administration
-- IT Infrastructure Administration
-- Telecommunications and VoIP
-
-## 3. Training Statistics
-
-| Indicator | Value |
-|---|---|
-| Training started | November 2026 |
-| Planned laboratories | 20 |
-| Completed laboratories | 0 |
-| Laboratories in progress | 1 |
-| Documented incidents | 1 |
-| Total training hours | Pending |
-
-## 4. Training Sessions
+## 2. Training Sessions
 
 | Date | Laboratory | Activities | Duration |
 |---|---|---|---|
-| Before 2026-11-25 | LAB-001 | Environment preparation and VirtualBox installation troubleshooting | 30 min |
-| 2026-11-25 | LAB-001 | Technical tools, PowerShell, Git and documentation | 1 h 15 min |
-| | | **Total** | **1 h 45 min** |
+| Before 2026-11-25 | LAB-001 | Initial environment preparation and VirtualBox troubleshooting | 30 min |
+| 2026-11-25 | LAB-001 | Technical tools, PowerShell, directory structure and GitHub repository | 1 h 15 min |
+| 2026-11-27 | LAB-001 | Ubuntu Server ISO download, SHA-256 verification and VirtualBox investigation | 1 h |
+| 2026-11-28 | LAB-001 | VirtualBox configuration recovery, Ubuntu Server deployment, SSH, system updates and snapshot | 2 h |
+| 2026-11-29 | LAB-001 | Cisco Packet Tracer, IPv4, ICMP, ARP, MAC address learning, Wireshark and technical documentation | 1 h 30 min |
 
-## 5. Laboratory Progress
+## 3. Laboratory Summary
 
-| ID | Laboratory | Status | Duration |
-|---|---|---|---|
-| LAB-001 | Technical environment setup | In progress | Pending |
-| LAB-002 | TCP/IP and IPv4 addressing | Planned | - |
-| LAB-003 | Subnetting | Planned | - |
-| LAB-004 | Network analysis with Wireshark | Planned | - |
-| LAB-005 | Cisco IOS fundamentals | Planned | - |
-| LAB-006 | VLANs and trunking | Planned | - |
-| LAB-007 | Inter-VLAN routing | Planned | - |
-| LAB-008 | DHCP, DNS and NAT | Planned | - |
-| LAB-009 | pfSense installation | Planned | - |
-| LAB-010 | Firewall configuration | Planned | - |
-| LAB-011 | Ubiquiti UniFi | Planned | - |
-| LAB-012 | Wireless networking | Planned | - |
-| LAB-013 | Asterisk installation | Planned | - |
-| LAB-014 | SIP protocol | Planned | - |
-| LAB-015 | IP PBX configuration | Planned | - |
-| LAB-016 | SIP and RTP traffic analysis | Planned | - |
-| LAB-017 | Quality of Service (QoS) | Planned | - |
-| LAB-018 | Linux and Windows administration | Planned | - |
-| LAB-019 | macOS administration and support | Planned | - |
-| LAB-020 | Professional infrastructure scenario | Planned | - |
+| Laboratory | Title | Sessions | Total Duration | Status |
+|---|---|---|---|---|
+| LAB-001 | Technical Environment Setup | 5 | 6 h 15 min | Technical validation completed |
+| LAB-002 | TCP/IP and IPv4 Fundamentals | 0 | 0 h | Planned |
 
-## 6. Incident Register
+## 4. Incident Summary
 
-| ID | Description | Related Lab | Status |
-|---|---|---|---|
-| INC-001 | VirtualBox installation issue | LAB-001 | Resolved |
-
-## 7. Monthly Training Summary
-
-| Month | Training Hours | Completed Labs |
+| Incident | Description | Status |
 |---|---|---|
-| November 2026 | Pending | 0 |
+| INC-001 | VirtualBox Installation Issue | Resolved |
+| INC-002 | VirtualBox Global Configuration Corruption | Resolved |
+| INC-003 | Ubuntu Server Startup Performance | Resolved - Monitoring |
 
-## 8. Training Methodology
+## 5. Cumulative Training Time
 
-- Theoretical knowledge review
-- Hands-on technical exercises
-- Professional troubleshooting scenarios
-- Knowledge assessment
-- Technical documentation
-- Version control and publication
+- **Total training sessions:** 5
+- **Total training time:** 6 h 15 min
+- **Technically validated laboratories:** 1
+- **Documented incidents:** 3
 
-## 9. Continuous Improvement
+## 6. Next Objectives
 
-Training statistics and laboratory progress
-will be updated regularly based on actual
-completed activities and recorded training time.
+- Complete LAB-001 documentation review and publication.
+- Start LAB-002: TCP/IP and IPv4 Fundamentals.
+- Continue developing practical networking skills.
+- Maintain structured technical documentation.
+- Track training time and laboratory progress.
+
+---
+
+Last updated: November 29, 2026
