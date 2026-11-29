@@ -31,7 +31,9 @@ and cybersecurity.
 
 | Date | Laboratory | Activities | Duration |
 |---|---|---|---|
-| Pending | LAB-001 | Technical environment setup | Pending |
+| Before 2026-11-25 | LAB-001 | Environment preparation and VirtualBox installation troubleshooting | 30 min |
+| 2026-11-25 | LAB-001 | Technical tools, PowerShell, Git and documentation | 1 h 15 min |
+| | | **Total** | **1 h 45 min** |
 
 ## 5. Laboratory Progress
 
