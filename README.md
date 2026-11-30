@@ -29,13 +29,21 @@ laboratories and professional troubleshooting scenarios.
 | Metric | Result |
 |---|---|
 | Planned laboratories | 20 |
-| Technically validated laboratories | 1 |
-| Laboratory progress | 5% |
-| Documented technical incidents | 3 |
-| Resolved incidents | 2 |
+| Technically validated laboratories | 2 |
+| Laboratory progress | 10% |
+| Documented actual incidents | 3 |
+| Resolved actual incidents | 2 |
 | Resolved incidents under monitoring | 1 |
-| Total practical training time | 6 h 15 min |
-| Next laboratory | LAB-002 |
+| Documented simulated incidents | 1 |
+| Total recorded training time | 7 h 10 min |
+| Latest assessment score | 85.6% |
+| Next laboratory | LAB-003 |
+
+AI-assisted documentation time is excluded from
+the recorded training time.
+
+Laboratory progress is calculated by the number of
+technically validated laboratories.
 
 [View the detailed training log](TRAINING-LOG.md)
 
@@ -59,9 +67,9 @@ laboratories and professional troubleshooting scenarios.
 
 | ID | Laboratory | Status |
 |---|---|---|
-| [LAB-001](00-LAB-Setup/LAB-001.md) | Technical environment setup | Technically validated |
-| LAB-002 | TCP/IP and IPv4 addressing | Planned |
-| LAB-003 | Subnetting | Planned |
+| [LAB-001](00-LAB-Setup/LAB-001.md) | Technical Environment Setup | Technically validated |
+| [LAB-002](01-Networking/LAB-002.md) | TCP/IP and IPv4 Fundamentals | Technically validated |
+| LAB-003 | IPv4 Subnetting & CIDR | Planned |
 | LAB-004 | Network analysis with Wireshark | Planned |
 | LAB-005 | Cisco IOS fundamentals | Planned |
 | LAB-006 | VLANs and trunking | Planned |
@@ -80,9 +88,61 @@ laboratories and professional troubleshooting scenarios.
 | LAB-019 | macOS administration and support | Planned |
 | LAB-020 | Professional infrastructure scenario | Planned |
 
-## Featured Laboratory
+## Featured Laboratories
 
-### LAB-001 — Technical Environment Setup
+### LAB-002 - TCP/IP and IPv4 Fundamentals
+
+**Technical validation date:** November 30, 2026
+
+**Practical training duration:** 55 min
+
+**Assessment score:** 38.5/45 (85.6%)
+
+This laboratory focuses on fundamental networking
+concepts, Windows network diagnostics and structured
+IT support troubleshooting.
+
+#### Key Achievements
+
+**Networking Fundamentals**
+
+- OSI and TCP/IP reference models.
+- Data encapsulation.
+- IPv4 configuration and prefix analysis.
+- Physical and virtual network interface identification.
+- ARP and MAC address resolution.
+- IPv4 routing table analysis.
+- Longest Prefix Match.
+- Route and interface metrics.
+
+**Network Diagnostics**
+
+- Progressive ICMP connectivity testing.
+- DNS resolution and resolver comparison.
+- ARP cache and neighbour state analysis.
+- Traceroute and IP TTL analysis.
+- TCP service connectivity testing.
+- HTTP and HTTPS port validation.
+
+**IT Support and Incident Management**
+
+- DHCP and APIPA troubleshooting.
+- DHCP DORA process.
+- Simulated professional incident resolution.
+- Post-intervention validation methodology.
+- Root cause analysis.
+- End-user service confirmation methodology.
+- Windows networking command reference.
+
+[View the complete LAB-002 report](01-Networking/LAB-002.md)
+
+[View the Windows networking command reference](01-Networking/LAB-002.md#appendix-a--windows-networking-command-reference)
+
+[View the simulated DHCP incident](08-Troubleshooting/INC-SIM-001.md)
+
+---
+
+### LAB-001 - Technical Environment Setup
 
 **Technical validation date:** November 29, 2026
 
@@ -92,9 +152,9 @@ This laboratory establishes a functional technical
 environment for future infrastructure, networking
 and telecommunications exercises.
 
-### Key Achievements
+#### Key Achievements
 
-#### Virtualization and Infrastructure
+**Virtualization and Infrastructure**
 
 - Hardware virtualization verification.
 - VirtualBox installation and configuration.
@@ -103,7 +163,7 @@ and telecommunications exercises.
 - Ubuntu Server deployment.
 - Baseline snapshot creation.
 
-#### System Administration
+**System Administration**
 
 - Windows administration using PowerShell.
 - Linux command-line administration.
@@ -112,7 +172,7 @@ and telecommunications exercises.
 - Software package management.
 - System and kernel log analysis.
 
-#### Networking
+**Networking**
 
 - Basic Cisco switched LAN deployment.
 - Static IPv4 addressing.
@@ -123,7 +183,7 @@ and telecommunications exercises.
 - Network traffic capture with Wireshark.
 - Ethernet, IPv4 and ICMP protocol analysis.
 
-#### Troubleshooting
+**Troubleshooting**
 
 - Windows Installer investigation.
 - VirtualBox XML configuration recovery.
@@ -131,7 +191,7 @@ and telecommunications exercises.
 - IPv4 addressing troubleshooting.
 - Structured incident documentation.
 
-#### Professional Practices
+**Professional Practices**
 
 - Git repository initialization.
 - GitHub publication.
@@ -143,14 +203,23 @@ and telecommunications exercises.
 
 ## Incident Management
 
-Technical incidents encountered during the laboratories
-are documented using a structured troubleshooting approach.
+Technical incidents and simulated troubleshooting
+scenarios are documented using a structured
+professional methodology.
+
+### Actual Technical Incidents
 
 | ID | Incident | Status |
 |---|---|---|
 | [INC-001](08-Troubleshooting/INC-001.md) | VirtualBox installation issue | Resolved |
 | [INC-002](08-Troubleshooting/INC-002.md) | VirtualBox global configuration corruption | Resolved |
 | [INC-003](08-Troubleshooting/INC-003.md) | Ubuntu Server startup performance | Resolved - Monitoring |
+
+### Simulated Troubleshooting Scenarios
+
+| ID | Incident | Status |
+|---|---|---|
+| [INC-SIM-001](08-Troubleshooting/INC-SIM-001.md) | DHCP failure and APIPA address | Resolved - Simulation |
 
 Each incident report documents, where applicable:
 
@@ -165,40 +234,48 @@ Each incident report documents, where applicable:
 
 Confirmed findings are distinguished from hypotheses.
 
+Simulated incidents are clearly identified and
+separated from actual technical incidents.
+
 ## Repository Structure
 
-    IT-Infrastructure-Telecom-Labs/
-    |-- 00-LAB-Setup/
-    |   |-- LAB-001.md
-    |-- 01-Networking/
-    |-- 02-Cisco/
-    |-- 03-pfSense/
-    |-- 04-Ubiquiti/
-    |-- 05-VoIP-Asterisk/
-    |-- 06-Cybersecurity/
-    |-- 07-System-Administration/
-    |-- 08-Troubleshooting/
-    |   |-- INC-001.md
-    |   |-- INC-002.md
-    |   |-- INC-003.md
-    |-- .gitignore
-    |-- README.md
-    |-- TRAINING-LOG.md
+```text
+IT-Infrastructure-Telecom-Labs/
+|-- 00-LAB-Setup/
+|   |-- LAB-001.md
+|-- 01-Networking/
+|   |-- LAB-002.md
+|-- 02-Cisco/
+|-- 03-pfSense/
+|-- 04-Ubiquiti/
+|-- 05-VoIP-Asterisk/
+|-- 06-Cybersecurity/
+|-- 07-System-Administration/
+|-- 08-Troubleshooting/
+|   |-- INC-001.md
+|   |-- INC-002.md
+|   |-- INC-003.md
+|   |-- INC-SIM-001.md
+|-- .gitignore
+|-- README.md
+|-- TRAINING-LOG.md
+```
 
 Some directories are reserved for future laboratories
 and will appear on GitHub when documentation is added.
 
 ## Methodology
 
-Each laboratory includes:
+Each laboratory includes, where applicable:
 
-- Technical objectives
-- Theoretical concepts
-- Practical configurations
-- Validation and testing
-- Troubleshooting
-- Technical documentation
-- Lessons learned
+- Technical objectives.
+- Theoretical concepts.
+- Practical configurations.
+- Validation and testing.
+- Troubleshooting.
+- Technical assessments.
+- Technical documentation.
+- Lessons learned.
 
 The learning approach emphasizes practical experience,
 structured troubleshooting and technical validation.
@@ -211,6 +288,13 @@ environments, with limited connectivity tests where required.
 Sensitive information, credentials, private keys,
 raw network captures and virtual machine disks
 are excluded from this repository.
+
+Internal network addresses, MAC addresses, network
+names and infrastructure identifiers are anonymized
+or omitted where necessary.
+
+Simulated network configurations are explicitly
+identified as fictional.
 
 Configuration changes are performed with consideration
 for security, operational stability and data protection.
