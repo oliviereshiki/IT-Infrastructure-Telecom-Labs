@@ -29,21 +29,26 @@ laboratories and professional troubleshooting scenarios.
 | Metric | Result |
 |---|---|
 | Planned laboratories | 20 |
-| Technically validated laboratories | 2 |
-| Laboratory progress | 10% |
+| Technically validated laboratories | 3 |
+| Laboratory progress | 15% |
 | Documented actual incidents | 3 |
 | Resolved actual incidents | 2 |
 | Resolved incidents under monitoring | 1 |
-| Documented simulated incidents | 1 |
-| Total recorded training time | 7 h 10 min |
-| Latest assessment score | 85.6% |
-| Next laboratory | LAB-003 |
+| Documented simulated incidents | 2 |
+| Total recorded training time | 13 h 22 min |
+| Total training sessions | 11 |
+| Latest laboratory assessment score | 77.8% |
+| Latest incident assessment score | 85% |
+| Next laboratory | LAB-004 |
 
 AI-assisted documentation time is excluded from
 the recorded training time.
 
 Laboratory progress is calculated by the number of
 technically validated laboratories.
+
+Assessment scores represent internal training evaluations,
+not external certifications.
 
 [View the detailed training log](TRAINING-LOG.md)
 
@@ -69,7 +74,7 @@ technically validated laboratories.
 |---|---|---|
 | [LAB-001](00-LAB-Setup/LAB-001.md) | Technical Environment Setup | Technically validated |
 | [LAB-002](01-Networking/LAB-002.md) | TCP/IP and IPv4 Fundamentals | Technically validated |
-| LAB-003 | IPv4 Subnetting & CIDR | Planned |
+| [LAB-003](01-Networking/LAB-003.md) | IPv4 Subnetting & CIDR | Technically validated |
 | LAB-004 | Network analysis with Wireshark | Planned |
 | LAB-005 | Cisco IOS fundamentals | Planned |
 | LAB-006 | VLANs and trunking | Planned |
@@ -89,6 +94,94 @@ technically validated laboratories.
 | LAB-020 | Professional infrastructure scenario | Planned |
 
 ## Featured Laboratories
+
+### LAB-003 - IPv4 Subnetting and CIDR
+
+**Technical validation date:** December 8, 2026
+
+**Training duration:** 6 h 12 min
+
+**Overall assessment score:** 188.25/242 (77.8%)
+
+**Final examination score:** 36/50 (72%)
+
+**Incident assessment score:** 25.5/30 (85%)
+
+This laboratory focuses on IPv4 subnetting, network
+addressing design, Cisco router configuration and
+structured inter-subnet connectivity troubleshooting.
+
+#### Key Achievements
+
+**IPv4 Addressing and Network Design**
+
+- Binary and decimal IPv4 conversions.
+- Subnet mask and CIDR analysis.
+- Network and broadcast address calculations.
+- Usable host range determination.
+- Fixed Length Subnet Masking (FLSM).
+- Variable Length Subnet Masking (VLSM).
+- Departmental IPv4 addressing plans.
+- Subnet boundary and overlap verification.
+
+**Cisco Networking**
+
+- Cisco 2911 router configuration.
+- Deployment of three Cisco 2960 switches.
+- Configuration of six simulated workstations.
+- Implementation of three routed IPv4 networks.
+- Static IPv4 addressing and gateway configuration.
+- Cisco IOS interface administration.
+- Connected and local route verification.
+- Running and startup configuration management.
+
+**Network Validation and Diagnostics**
+
+- Local subnet connectivity testing.
+- Default gateway connectivity testing.
+- Inter-subnet routing validation.
+- ARP cache analysis.
+- ICMP and TTL analysis.
+- Traceroute path verification.
+- Layer 2 and Layer 3 forwarding analysis.
+
+**IT Support and Incident Management**
+
+- Incorrect subnet mask troubleshooting.
+- Local and remote destination classification.
+- ARP resolution failure analysis.
+- Targeted corrective actions.
+- Post-resolution validation methodology.
+- Professional user communication.
+- Structured incident documentation.
+
+#### Technical Validation Summary
+
+| Metric | Result |
+|---|---|
+| Configured router interfaces | 3/3 |
+| Configured workstations | 6/6 |
+| Verified connected and local routes | 6/6 |
+| Successful connectivity tests | 15/15 |
+| Connectivity tests supported by command output or screenshots | 12 |
+| Additional operator-confirmed connectivity tests | 3 |
+| ICMP replies verified in the first 12 tests | 48/48 |
+| Packet loss in the first 12 tests | 0% |
+| Simulated troubleshooting assessment | 85% |
+
+All infrastructure configurations were implemented
+in Cisco Packet Tracer.
+
+The troubleshooting incident was simulated separately
+without modifying the validated laboratory project.
+
+[View the complete LAB-003 report](01-Networking/LAB-003.md)
+
+[View the Cisco IOS and workstation command reference](01-Networking/LAB-003.md#appendix-a--command-reference)
+
+[View the simulated subnet mask incident](08-Troubleshooting/INC-SIM-002.md)
+
+---
 
 ### LAB-002 - TCP/IP and IPv4 Fundamentals
 
@@ -220,6 +313,7 @@ professional methodology.
 | ID | Incident | Status |
 |---|---|---|
 | [INC-SIM-001](08-Troubleshooting/INC-SIM-001.md) | DHCP failure and APIPA address | Resolved - Simulation |
+| [INC-SIM-002](08-Troubleshooting/INC-SIM-002.md) | Incorrect IPv4 subnet mask | Resolved - Simulation |
 
 Each incident report documents, where applicable:
 
@@ -245,6 +339,7 @@ IT-Infrastructure-Telecom-Labs/
 |   |-- LAB-001.md
 |-- 01-Networking/
 |   |-- LAB-002.md
+|   |-- LAB-003.md
 |-- 02-Cisco/
 |-- 03-pfSense/
 |-- 04-Ubiquiti/
@@ -256,6 +351,7 @@ IT-Infrastructure-Telecom-Labs/
 |   |-- INC-002.md
 |   |-- INC-003.md
 |   |-- INC-SIM-001.md
+|   |-- INC-SIM-002.md
 |-- .gitignore
 |-- README.md
 |-- TRAINING-LOG.md
